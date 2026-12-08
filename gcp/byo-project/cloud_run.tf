@@ -46,7 +46,6 @@ locals {
     FLEET_MYSQL_TLS_CONFIG                  = var.fleet_config.mysql_tls_config
     FLEET_REDIS_ADDRESS                     = "${module.memstore.host}:${module.memstore.port}"
     FLEET_REDIS_USE_TLS                     = "false"
-    FLEET_UPGRADES_ALLOW_MISSING_MIGRATIONS = "1"
     FLEET_LOGGING_JSON                      = "true"
     FLEET_LOGGING_DEBUG                     = var.fleet_config.debug_logging
     FLEET_SERVER_TLS                        = "false"
